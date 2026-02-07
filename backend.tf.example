@@ -1,0 +1,17 @@
+# ========================================
+# Terraform Cloud Backend Configuration
+# ========================================
+#
+# ІНСТРУКЦІЯ:
+# 1. Скопіюйте цей файл: cp backend.tf.example backend.tf
+# 2. Замініть YOUR_ORG_NAME та YOUR_WORKSPACE_NAME на ваші значення
+
+terraform {
+  cloud {
+    organization = "YOUR_ORG_NAME"  # Змініть на вашу організацію
+
+    workspaces {
+      name = "YOUR_WORKSPACE_NAME"  # Змініть на ваш workspace
+    }
+  }
+}
